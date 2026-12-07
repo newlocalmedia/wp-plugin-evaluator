@@ -4,7 +4,7 @@ A single-file, interactive tool for deciding whether a WordPress plugin — or a
 extension, or any other installable code — earns a place in a site you build, maintain,
 or stake your name on.
 
-**[▶ Open the live tool](https://dknauss.github.io/wp-plugin-evaluator/)**
+**[▶ Open the live tool](https://newlocalmedia.github.io/wp-plugin-evaluator/)**
 
 ## What it does
 
